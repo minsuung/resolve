@@ -1,0 +1,10 @@
+# Default owners for everything
+* @kimminseong
+
+# Feature-specific owners (update as team grows)
+# /src/features/auth/ @auth-team
+# /src/features/conversations/ @core-team
+# /src/lib/github/ @api-team
+
+# CI/CD
+/.github/ @kimminseong
