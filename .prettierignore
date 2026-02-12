@@ -1,0 +1,28 @@
+# Dependencies
+node_modules
+pnpm-lock.yaml
+
+# Build outputs
+.next
+out
+build
+dist
+
+# Generated files
+*.generated.*
+next-env.d.ts
+
+# Cache
+.cache
+.turbo
+
+# Coverage
+coverage
+
+# IDE
+.idea
+.vscode
+
+# Misc
+*.min.js
+*.min.css
